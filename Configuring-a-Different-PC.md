@@ -88,6 +88,81 @@ At this point, maybe after a restart, you should be able to turn on the X-Bike a
 
 Unfortunately, Windows 10, before very long, will restore the newer driver. For a more permanent solution, see Section “PL2303HXA Driver Support”.
 
+# Installing PostgreSQL
+
+PostgreSQL is database server software that X-Dream uses to manage user data.
+Install it from “Live\postgresql-9.1.3-1-windows.exe”
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/cc7931c3-bf09-417b-9c85-6a7b41715526)
+
+If you want you can also download later versions (and 64-bit if you're using 64-bit Windows), but version 10 and beyond are much bigger than version 9.
+When prompted for a password for the service account, use “postgres”.
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/720eb2cb-7ecd-4e35-9e1b-655b859f2ba3)
+
+If asked, don’t run Stack Builder.
+Locate the PostgreSQL config file in the Trixter installation folder:
+     Trixter\Live\pg_hba.conf
+Locate the corresponding file in the PostgreSQL installation, e.g.
+    C:\Program Files\PostgreSQL\9.1\data\pg_hba.conf
+Make a backup copy of this file, and replace it with Trixter\Live\pg_hba.conf
+Restart the PC (or just the postgresql service, if you know how to use the Services applet under administrative tools) so that it picks up the configuration changes.
+
+# Restoring the Database (optional)
+
+This is not necessary if you don’t want to transfer user data from another computer.
+1.	Double click the shortcut for the TrixterAppRelease executable that you created on the desktop. This should start the X-dream software. At some point between doing this and telling you to press the green button to start, the application creates a new database named “trixter” in the PostgreSQL server. 
+2.	Exit from the application using Alt-F4.
+3.	Find the “pgAdmin III” application:
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/57273bc4-fd78-4ba0-956a-76c74663cee6)
+
+4.	Click down to the trixter database using the password “postgres”, right click and select “Restore…”
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/5aede12c-6141-4810-92a7-8449ffedbfb9)
+
+5.	Enter the path to your backup of the database and set the format and rolename options.
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/86a1e604-60a2-4e13-af67-662d8ed07134)
+
+6.	On the “Restore Options #1” tab, enable “Clean before restore”
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/6a9b3b31-5eca-4e06-9356-ffb8e44f4533)
+
+7.	Click “Restore”. Look for an exit code of 0.
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/5241b5cb-7552-4ab6-ab4f-3a0c041c624b)
+
+# Diagnostic Applications
+
+There are 2 diagnostic applications supplied.
+- The X-Dream Test console application
+- The Trixter Diagnostics application.
+
+## The X-Dream Test Console Application
+
+This is a console application that reads the COM2 port and interprets the signal coming from the bike, displaying the numbers in a simple text display:
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/86fc636c-0f5a-414c-866c-083d1a4bee68)
+
+Aside from installing the PL-2303 driver, this console application has no special requirements for installation.
+
+## The Trixter Diagnostics Applications
+
+![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/7dabcffa-b04c-4239-b38a-ab816ba7ea65)
+
+This application can be found in the “Trixter Additional Apps\Diagnostics” folder. The executable is TrixterDiagnostics.exe. 
+This application requires a registry key in the current user’s hive (local machine hive doesn’t work).
+Create a text file called trixter.reg with the following content:
+
+`Windows Registry Editor Version 5.00`
+`[HKEY_CURRENT_USER\Software\Trixter]`
+`[HKEY_CURRENT_USER\Software\Trixter\X Dream Biking]`
+`"Trixter Install Path"="C:\\Program Files\\Trixter"`
+
+Replace the “C:\\Program Files\\Trixter” with the actual path to the Trixter folder, being careful to use double-backslashes. 
+Save the file.
+Right click the file and select “Merge” and click yes to the dialog boxes asking you to confirm. Windows is typically cautious about letting users do this, because editing the registry can be dangerous. The above script is not dangerous.
 
 
 

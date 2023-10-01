@@ -1,7 +1,7 @@
-• Install the X-Dream Software
-• Connect the X-Bike
-• Install the PostgreSQL software
-• (optionally) Restore the user database
+* Install the X-Dream Software
+* Connect the X-Bike
+* Install the PostgreSQL software
+* (optionally) Restore the user database
 
 # Installing the X-Dream Software
 On the new system, unzip the zip file with the Trixter software.
@@ -13,8 +13,8 @@ You should end up with the Trixter folder under Program Files (or Program Files 
 Navigate into the “Trixter Additional Apps” folder.
 Right click and drag the “XDream Test” executable onto the desktop, and when you release the right mouse button, select “Create Shortcuts Here”. 
 Do the same for these executables:
--	Live\TrixterAppRelease.exe
--	Trixter Additional Apps\Diagnostics\TrixterDiagnostics.exe
+* Live\TrixterAppRelease.exe
+* Trixter Additional Apps\Diagnostics\TrixterDiagnostics.exe
 
 # Connecting the X-Bike – the Prolific USB-to-Serial COM Port
 
@@ -136,8 +136,8 @@ This is not necessary if you don’t want to transfer user data from another com
 # Diagnostic Applications
 
 There are 2 diagnostic applications supplied.
-- The X-Dream Test console application
-- The Trixter Diagnostics application.
+* The X-Dream Test console application
+* The Trixter Diagnostics application.
 
 ## The X-Dream Test Console Application
 

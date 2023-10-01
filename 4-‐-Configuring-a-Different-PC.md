@@ -5,20 +5,20 @@
 
 # Installing the X-Dream Software
 On the new system, unzip the zip file with the Trixter software.
-If “C:\Program Files (x86)” exists, put it there. Otherwise, put it in “C:\Program Files”. 
+If "C:\Program Files (x86)" exists, put it there. Otherwise, put it in "C:\Program Files". 
 You should end up with the Trixter folder under Program Files (or Program Files (x86))
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/f505f20e-9a41-4ab0-81a1-6f2e1f6bf38c)
 
-Navigate into the “Trixter Additional Apps” folder.
-Right click and drag the “XDream Test” executable onto the desktop, and when you release the right mouse button, select “Create Shortcuts Here”. 
+Navigate into the "Trixter Additional Apps" folder.
+Right click and drag the "XDream Test" executable onto the desktop, and when you release the right mouse button, select "Create Shortcuts Here". 
 Do the same for these executables:
 * Live\TrixterAppRelease.exe
 * Trixter Additional Apps\Diagnostics\TrixterDiagnostics.exe
 
-# Connecting the X-Bike – the Prolific USB-to-Serial COM Port
+# Connecting the X-Dream Bike – the Prolific USB-to-Serial COM Port
 
-The X-Bike is connected to the computer by means of a USB cable, but it communicates with the computer using a serial to USB converter, a “Prolific(TM) PL-2303” to be more precise.
+The X-Dream Bike is connected to the computer by means of a USB cable, but it communicates with the computer using a serial to USB converter, a “Prolific(TM) PL-2303” to be more precise.
 
 In the Trixter\Live folder there is an executable called:
 	PL-2303 Driver Installer.exe
@@ -29,7 +29,7 @@ Once it’s done, navigate to the Device Manager:
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/9d3f6579-6091-4bbd-80f8-f37b3c7b7c66)
 
-Under Ports (COM and LPT) there should now be “Prolific USB-to-Serial Comm Port (COM-x)” where x is a number. This number needs to be 2, but it probably isn’t.
+Under Ports (COM and LPT) there should now be “Prolific USB-to-Serial Comm Port (COM-x)” where x is a number. This number needs to be 2, but it possibly isn’t.
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/a34d6844-1894-415c-b6b5-bb5dbbd6b45b)
 
@@ -49,10 +49,10 @@ Then configure the port as follows:
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/ca0bd41a-cf75-402e-bf1f-51f99c7aa6f6)
 
-7.	Disable “Allow the computer to turn off this device to save power”.
+7.	Disable "Allow the computer to turn off this device to save power"
 8.	Click OK on the properties dialog.
 
-It may warn you that another application has already opened the port or some other error. Ignore this. Do check that other COM ports in under “Ports (COM & LPT) are not configured to COM2 though – change them to something else or disable them if they are.
+It may warn you that another application has already opened the port or some other error. Ignore this. Do check that other COM ports in under "Ports (COM & LPT)" are not configured to COM2 though – change them to something else or disable them if they are.
 Restart the machine and return to the device manager.
 A problem you might encounter here is an update of the driver, either automatically by Windows, a person doing it manually, or any driver update utility. This will likely make it stop working. It can look like this:
 
@@ -62,11 +62,11 @@ To fix this, you need to restore the version of the driver that was supplied wit
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/7bd03511-72bf-468f-971b-7800d13868b7)
 
-Then “Browse my computer for drivers”:
+Then "Browse my computer for drivers":
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/264cfd2c-690c-4ac0-a4b7-90aedbc333a6)
 
-Then “Let me pick from a list of available drivers on my computer”
+Then "Let me pick from a list of available drivers on my computer"
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/50346fc9-5efd-441f-8c3a-8bb86b1df77c)
 
@@ -111,13 +111,13 @@ Restart the PC (or just the postgresql service, if you know how to use the Servi
 # Restoring the Database (optional)
 
 This is not necessary if you don’t want to transfer user data from another computer.
-1.	Double click the shortcut for the TrixterAppRelease executable that you created on the desktop. This should start the X-dream software. At some point between doing this and telling you to press the green button to start, the application creates a new database named “trixter” in the PostgreSQL server. 
+1.	Double click the shortcut for the TrixterAppRelease executable that you created on the desktop. This should start the X-dream software. At some point between doing this and telling you to press the green button to start, the application creates a new database named trixter" in the PostgreSQL server. 
 2.	Exit from the application using Alt-F4.
-3.	Find the “pgAdmin III” application:
+3.	Find the "pgAdmin III" application:
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/57273bc4-fd78-4ba0-956a-76c74663cee6)
 
-4.	Click down to the trixter database using the password “postgres”, right click and select “Restore…”
+4.	Click down to the trixter database using the password "postgres", right click and select "Restore…"
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/5aede12c-6141-4810-92a7-8449ffedbfb9)
 
@@ -125,11 +125,11 @@ This is not necessary if you don’t want to transfer user data from another com
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/86a1e604-60a2-4e13-af67-662d8ed07134)
 
-6.	On the “Restore Options #1” tab, enable “Clean before restore”
+6.	On the "Restore Options #1" tab, enable "Clean before restore"
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/6a9b3b31-5eca-4e06-9356-ffb8e44f4533)
 
-7.	Click “Restore”. Look for an exit code of 0.
+7.	Click "Restore". Look for an exit code of 0.
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/5241b5cb-7552-4ab6-ab4f-3a0c041c624b)
 
@@ -151,23 +151,17 @@ Aside from installing the PL-2303 driver, this console application has no specia
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/7dabcffa-b04c-4239-b38a-ab816ba7ea65)
 
-This application can be found in the “Trixter Additional Apps\Diagnostics” folder. The executable is TrixterDiagnostics.exe. 
-This application requires a registry key in the current user’s hive (local machine hive doesn’t work).
+This application can be found in the "Trixter Additional Apps\Diagnostics" folder. The executable is TrixterDiagnostics.exe. 
+This application requires a registry key in the current user's hive (local machine hive doesn't work).
 Create a text file called trixter.reg with the following content:
 
 ```
-Windows Registry Editor Version 5.00``
-[HKEY_CURRENT_USER\Software\Trixter]``
-[HKEY_CURRENT_USER\Software\Trixter\X Dream Biking]``
-"Trixter Install Path"="C:\\Program Files\\Trixter"``
+Windows Registry Editor Version 5.00
+[HKEY_CURRENT_USER\Software\Trixter]
+[HKEY_CURRENT_USER\Software\Trixter\X Dream Biking]
+"Trixter Install Path"="C:\\Program Files\\Trixter"
 ```
 
-Replace the “C:\\Program Files\\Trixter” with the actual path to the Trixter folder, being careful to use double-backslashes. 
+Replace the "C:\\Program Files\\Trixter" with the actual path to the Trixter folder, being careful to use double-backslashes. 
 Save the file.
-Right click the file and select “Merge” and click yes to the dialog boxes asking you to confirm. Windows is typically cautious about letting users do this, because editing the registry can be dangerous. The above script is not dangerous.
-
-
-
-
-
-
+Right click the file and select "Merge" and click yes to the dialog boxes asking you to confirm. Windows is typically cautious about letting users do this, because editing the registry can be dangerous. The above script is not dangerous.

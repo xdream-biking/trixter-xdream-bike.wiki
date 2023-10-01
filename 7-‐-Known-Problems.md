@@ -6,7 +6,28 @@ Although the simulation can be used for its purpose on a PC other than the origi
 
 As far as the author knows, on hardware other than the original Dell PCs, X-dream app displays these files with blank (blue) video and working audio. These files play okay in video applications such as Windows Media Player, just not in the X-Dream application itself.
 
-This can be avoided using dgVoodoo2.
+There's a DirectX wrapper called [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2/releases) that will make these videos display correctly in the application.
+
+Download and extract the archive, and copy these files to the directory where you have TrixterAppRelease.exe:
+
+```
+MS\x86\D3D8.dll
+MS\x86\D3D9.dll
+MS\x86\D3Dlmm.dll
+MS\x86\DDraw.dll
+dgVoodoo.conf
+dgVoodooCpl.exe
+```
+
+dgVoodooCpl.exe will need read/write access to the file dgVoodoo.conf, so alter the .conf file's permissions or run dgVoodooCpl.exe as an administrator. Run dgVoodooCpl.exe to edit the settings.
+On the DirectX tab, ensure that the selected video card is "dgVoodoo Virtual 3D Accelerated Card" with 512MB RAM.  Others have been observed to have problems.
+
+This has been observed to work on Intel HD, Intel HD 400, and Intel UHD 630 adapters.
+
+## Workaround
+
+Know when to press the green button and when such a time arises, press it.
+
 
 # PL2303HXA Driver Support
 

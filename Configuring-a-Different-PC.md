@@ -155,10 +155,12 @@ This application can be found in the “Trixter Additional Apps\Diagnostics” f
 This application requires a registry key in the current user’s hive (local machine hive doesn’t work).
 Create a text file called trixter.reg with the following content:
 
-`Windows Registry Editor Version 5.00`
-`[HKEY_CURRENT_USER\Software\Trixter]`
-`[HKEY_CURRENT_USER\Software\Trixter\X Dream Biking]`
-`"Trixter Install Path"="C:\\Program Files\\Trixter"`
+```
+Windows Registry Editor Version 5.00``
+[HKEY_CURRENT_USER\Software\Trixter]``
+[HKEY_CURRENT_USER\Software\Trixter\X Dream Biking]``
+"Trixter Install Path"="C:\\Program Files\\Trixter"``
+```
 
 Replace the “C:\\Program Files\\Trixter” with the actual path to the Trixter folder, being careful to use double-backslashes. 
 Save the file.

@@ -31,12 +31,11 @@ Know when to press the green button and when such a time arises, press it.
 
 # PL2303HXA Driver Support
 
-Unfortunately, Windows 10 keeps reverting to the newer PL2303 driver which doesn’t support the PL2303HXA chip in the X-Bike
+Unfortunately, Windows 10, before very long, will restore the newer driver keeps reverting to the newer PL2303 driver which doesn’t support the PL2303HXA chip in the X-Dream V1 Bike.
 
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/a0f35e6c-f598-41fd-9c77-2f990d410ebc)
+![image](https://user-images.githubusercontent.com/29954900/143041877-0942ece9-e443-4cf5-8c95-189656708f8b.png)
 
-According to internet hearsay, due to fake PL2303 chips on the market, Prolific dropped support for their older chips from their modern drivers. A solution is to force the use of an older driver, as has been specified in an earlier section.
-To stop Windows 10 from updating the driver for a specific device, you can apply some registry settings. In Windows 10 Professional, Enterprise and Educational editions, you can use gpedit.msc to edit group policy, and in all of those AND Home Edition you can make the resulting changes in the registry directly.
+A solution is to force the use of an older driver. To stop Windows 10 from updating the driver for a specific device, you can apply some registry settings. In Windows 10 Professional, Enterprise and Educational editions, you can use gpedit.msc to edit group policy, and in all of those AND Home Edition you can make the resulting changes in the registry directly.
 
 Copy the following text into a text file on the computer’s desktop and rename the file to pl2303.reg:
 
@@ -54,19 +53,19 @@ Windows Registry Editor Version 5.00
 
 On a home computer, this is likely to be alright. However, there are some things you need to check.
 
-1.	Check the Hardware IDs
-2.	Check for a pre-existing Device Installation Restriction Policy
-3.	Confirm the working PL2303 driver is installed
-4.	Merge the pl2303.reg file
+1. Check the Hardware IDs
+2. Check for a pre-existing Device Installation Restriction Policy
+3. Confirm the working PL2303 driver is installed
+4. Merge the pl2303.reg file
 
 ## Check the Hardware IDs
 
-Are the hardware IDs (USB\\VID_067B&PID_2303&REV_0300 and USB\\VID_067B&PID_2303) correct for this particular X-Bike?
+Are the hardware IDs (USB\\VID_067B&PID_2303&REV_0300 and USB\\VID_067B&PID_2303) correct for this particular X-Dream bike?
 
 Locate the Prolific USB to Serial Comm Port in Device Manager, right click it, and select Properties. 
 Go to the Details tab, and select the Hardware IDs property. The values should match the list in the reg file you’ve created. If they don’t, click them in the Value list with the right mouse button, select and copy and paste them into the pl2303.reg file in your text editor.
 
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/c69f8d60-48cb-40a3-92c1-3eebf2cf0b98)
+![image](https://user-images.githubusercontent.com/29954900/143042316-ee7d7c55-2a5b-4bde-b265-fd851f66928d.png)
 
 ## Check for a Pre-existing Device Installation Restriction Policy
 
@@ -76,12 +75,13 @@ To determine if there is an existing policy in place, do the following:
 
 Open regedit (WindowsKey-R, then enter regedit)
 
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/e3a5e68b-dfb0-4635-bdcf-397189c9cbb2)
+![image](https://user-images.githubusercontent.com/29954900/143042451-b4d730e3-6401-44ae-b7ed-1d0bfbef6d4e.png)
 
 Navigate as far as you can go to this key:
  HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\DeviceInstall\Restrictions\DenyDeviceIDs
 It most likely isn’t there, and you will only be able to go as far as HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/0c319f72-bd44-4c63-bb3b-1f17537698ed)
+
+![image](https://user-images.githubusercontent.com/29954900/143042497-c5a95607-cba8-4a0e-a328-3753db010c41.png)
 
 If this key is not present, there’s no need to proceed any further.
 
@@ -90,7 +90,7 @@ If it appears as above, i.e. with the correct hardware IDs listed under DenyDevi
 DenyDeviceIDs set to 1
 DenyDeviceIDsRetroactive set to 0
 
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/61000399-41cc-4ca0-ab89-d357432ab60a)
+![image](https://user-images.githubusercontent.com/29954900/143042558-9da98249-a516-4000-bdd7-1bc04ca71314.png)
 
 then it’s already set up and you don’t need to do anything other than confirm the working PL2303 driver is installed (next section).
 
@@ -107,37 +107,48 @@ Make a backup of the DeviceInstall key by right clicking and selecting Export. Y
 
 In Device Manager, it should look like this:
 
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/8812c7df-523b-4965-b897-738589c5eacd)
+![image](https://user-images.githubusercontent.com/29954900/143042759-4aa26de5-8518-4ba9-bb17-2dfcbf1b472f.png)
+ 
 and not this:
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/16dc0e7b-8c48-4047-97a8-415cf3e1d526)
-If it’s wrong, follow the instructions earlier in the document to make it right.
+ 
+![image](https://user-images.githubusercontent.com/29954900/143042736-86409507-fca9-4194-b55f-a19ed72f51b5.png)
+
+If it’s wrong, follow the instructions earlier in the wiki to make it right.
 
 ## Merge the pl2303.reg file
 Right click the pl2303.reg file and select Merge. Click yes to approve the change:
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/726d08a6-58b2-4a74-9c26-8e42fa7eacd7)
+![image](https://user-images.githubusercontent.com/29954900/143042861-16db1eb0-ac66-477a-aa26-c554e13e75ca.png)
 
 And Yes to the warning:
 
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/c86a7e3a-3f63-44c1-8980-0d5aad5cd9a8)
+
+
+![image](https://user-images.githubusercontent.com/29954900/143042911-365f6c8f-f82b-47de-8870-daa09f62b9ad.png)
+
+
+
 If you then navigate to HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\DeviceInstall\Restrictions you should see the new items. 
 Firstly, the DenyDeviceIDs name under the Restrictions key. Its value of 1 indicates that denying the listed device IDs is enabled. You can change this to 0 to turn it off. 
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/1ea8ca81-6f8d-4da5-aa71-48de09af7323)
-The name value pair DenyDeviceIDsRetroactive indicates if the policy should be applied to devices that are already installed. This must be disabled (0), or the X-Bike won’t even work with the right device driver:
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/bfd11196-fd18-4f51-b951-7ccc5c81a07d)
 
-The X-Bike’s internal PL2303’s hardware IDs are listed under the DenyDeviceIDs key in name/value pairs of increasing integer number (1,2,..)
+![image](https://user-images.githubusercontent.com/29954900/143042956-44353dcf-89f8-4759-84ae-5935ad879688.png)
 
-![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/f75eb760-b6f4-4d59-bd30-27a907d50078)
+The name value pair DenyDeviceIDsRetroactive indicates if the policy should be applied to devices that are already installed. This must be disabled (0), or the X-Dream bike won’t even work with the right device driver:
+
+![image](https://user-images.githubusercontent.com/29954900/143043024-89c58ea3-8181-4561-b519-59be286695b6.png)
+
+The X-Dream bike’s internal PL2303’s hardware IDs are listed under the DenyDeviceIDs key in name/value pairs of increasing integer number (1,2,..)
+
+![image](https://user-images.githubusercontent.com/29954900/143043073-e7272e7d-9957-42d1-9de7-3562df34f94b.png)
 
 Configured this way, Windows 10 should not try to update the driver. This effectively tells Windows, if one of these devices is plugged in, if it’s not installed already, don’t install it (i.e. do recognise that it’s there, but don’t connect it to the operating system by way of a driver). 
 
 This way, because the PL2303 with the old driver is already installed, Windows 10 accepts it and doesn’t (shouldn’t) try to adjust it.
 
-If something changes the DenyDeviceIDsRetroactive value to 1, Windows will apply the policy to the existing device installation as well, and the device will stop working.
+If something changes the DenyDeviceIDsRetroactive value to 1, Windows will apply the policy to the existing device installation as well, and the device will stop working..
 
 ## Caveats
 This configuration can fail for various reasons, e.g.
-* PL2303 (X-Bike) is plugged into a different USB socket
+* PL2303 (X-Dream Bike) is plugged into a different USB socket, or into a hub plugged into the same socket
 * The configured registry entries are reconfigured by another process, e.g. Group Policy
 * A user manually updating the driver
 

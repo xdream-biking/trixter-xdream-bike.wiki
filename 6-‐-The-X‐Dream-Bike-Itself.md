@@ -15,6 +15,7 @@ Apparently there are 2 different PCBs and they calibrate in slightly different w
 
 * Perform the _common calibration procedure_
 * Release the left gear up button
+
 If the console stays black, you have type X, otherwise you have type Y.
 
 **Calibration for type X**
@@ -23,6 +24,7 @@ If the console stays black, you have type X, otherwise you have type Y.
 * Release the left gear up button
 * Lean the handlebar all the way left, then all the way right, then all the way left, then release to center.
 * Press the left gear up button
+
 The console application should begin showing telemetry.
 
 **Calibration for type Y**
@@ -30,4 +32,5 @@ The console application should begin showing telemetry.
 * Perform the _common calibration procedure_ (do NOT release the left gear up button)
 * Lean the handlebar all the way left, then all the way right, then all the way left then release to center.
 * Release the left gear up button
+
 The console application should begin showing telemetry.

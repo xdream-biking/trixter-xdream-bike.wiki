@@ -1,8 +1,8 @@
 # Serial Communications - Telemetry from Bike
 
-The data comes in from the serial port at baud rate 115200 as 32-character text strings of characters 0-9 and a-f (lower case), i.e. hexadecimal text for 16 bytes. The bike this was measured on delivers packets at a rate of about 1 every 13ms.
+The data comes in from the serial port at baud rate 115200 as 32-character text strings of characters 0-9 and a-f (lower case), i.e. hexadecimal text for 16 bytes. The bike this has been measured to deliver packests at a rate of about 1 every 13ms (although this timing could be an artifact of the way of measuring).
 
-Here's what I have so far. Many thanks to the author of [this repo](https://github.com/tommetge/trixter) for a helpful start.
+Many thanks to the author of [this repo](https://github.com/tommetge/trixter) for a helpful start.
        
 ```
                                      00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00

@@ -24,17 +24,17 @@ Here's what I have so far. Many thanks to the author of [this repo](https://gith
           (0F) XOR of 00 to 0E----------------------------------------------------+
 ```
          
-Header is always 0x6a
-Steering [0, 255]
-Crank Position [1,60]
-Left Brake [135, 250] (250 when released)
-Right Brake [135, 250] (250 when released)
-Button Flags are a bitmapped field. See XDreamControllerButtons.cs
-Flywheel revolution time F: RPM = 600000/F approximately. #40 
-Crank revolution time C: RPM = 1/(C * 0.000006) approximately. #19 
-Heart rate is in beats per minute.
-Unknowns 02, 06, 07 are always 128, 255 and 255.
-0F is the XOR of the first 15 bytes.
+* Header is always 0x6a
+* Steering [0, 255]
+* Crank Position [1,60]
+* Left Brake [135, 250] (250 when released)
+* Right Brake [135, 250] (250 when released)
+* Button Flags are a bitmapped field. See XDreamControllerButtons.cs
+* Flywheel revolution time F: RPM = 600000/F approximately. #40 
+* Crank revolution time C: RPM = 1/(C * 0.000006) approximately. #19 
+* Heart rate is in beats per minute.
+* Unknowns 02, 06, 07 are always 128, 255 and 255.
+* 0F is the XOR of the first 15 bytes.
 
 Button flags combined into 1 16-bit unsigned integer and subtracted from 65535 form a bitmapped field:
 

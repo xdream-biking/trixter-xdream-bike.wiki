@@ -34,3 +34,7 @@ The console application should begin showing telemetry.
 * Release the left gear up button
 
 The console application should begin showing telemetry.
+
+# Painting the X-Dream V1 Bike
+
+The gold color of the author's bike was matched in a paint shop to: Ford (Europe) Noisette-Met 9TQC

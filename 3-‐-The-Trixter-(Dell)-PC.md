@@ -3,7 +3,7 @@
 - Copy the Trixter Software and Test Application
 - Export the PostgreSQL database using its backup feature.
 
-This section suggests to use a USB Flash Drive to copy the files off the PC. An 8GB drive should suffice.
+This section suggests to use a USB Flash Drive to copy the files off the PC. An 8GB drive should suffice. Please note these instructions are for the X-Dream 3 software associated with the X-Dream V1 bike, not the software associated with the X-Dream V2 bike which has a lot more in it.
 
 ## The Trixter Software and Test Application
 

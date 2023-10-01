@@ -1,4 +1,4 @@
-# Serial Communications (input / output packet content)
+# Serial Communications - Telemetry from Bike
 
 The data comes in from the serial port at baud rate 115200 as 32-character text strings of characters 0-9 and a-f (lower case), i.e. hexadecimal text for 16 bytes. The bike this was measured on delivers packets at a rate of about 1 every 13ms.
 
@@ -57,3 +57,22 @@ Red = 512
 Green = 2048
 
 ```
+
+# Serial Communications - Resistance Request to Bike
+
+Resistance is sent to the bike in a 6-byte block of data, not rendered to text like the incoming data.
+
+This must be resent at regular intervals, e.g. 10ms (this is a guess that works) otherwise the bike drops the resistance back to 0.
+
+There are 250 resistance levels. Each resistance packet is as follows:
+
+```
+                    6a 00 00 00 00 00
+00 Header (0x6a) ----+  |  |  |  |  |
+01 Level (0..0xFA)------+  |  |  |  |
+02 (Level+0x3C)%0xFF ------+  |  |  |
+03 (Level+0x5A)%0xFF ---------+  |  |
+04 (Level+0x78)%0xFF ------------+  |
+05 XOR of 00..04 -------------------+
+```
+

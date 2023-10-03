@@ -1,8 +1,9 @@
 # WMV Playback
 
 Although the simulation can be used for its purpose on a PC other than the original, there are a number of wmv (Windows Media Video) files included that the X-Dream software tries to play at various points. E.g. 
-•	When the application starts, and is displaying the X-Dream logo, if left alone it will start playing the wmv videos from the Live\Movies\AttractVideos folder (advertising).
-•	When a new tier is reached in the simulation, it plays wmv videos from the Live\Movies\TierCompletion folder (the spinning trophy cup).
+
+* When the application starts, and is displaying the X-Dream logo, if left alone it will start playing the wmv videos from the Live\Movies\AttractVideos folder (advertising).
+* When a new tier is reached in the simulation, it plays wmv videos from the Live\Movies\TierCompletion folder (the spinning trophy cup).
 
 As far as the author knows, on hardware other than the original Dell PCs, X-dream app displays these files with blank (blue) video and working audio. These files play okay in video applications such as Windows Media Player, just not in the X-Dream application itself.
 

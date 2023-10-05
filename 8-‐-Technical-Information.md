@@ -76,3 +76,40 @@ There are 250 resistance levels. Each resistance packet is as follows:
 05 XOR of 00..04 -------------------+
 ```
 
+# Diagnostic Utilities
+
+There are 2 diagnostic applications supplied with the original X-Dream software:
+
+> The X-Dream Test console application
+> The Trixter Diagnostics application.
+
+## The X-Dream Test Console Application
+
+This is a console application that reads the COM2 port and interprets the signal coming from the bike, displaying the numbers in a simple text display:
+
+![image](https://user-images.githubusercontent.com/29954900/143249411-93a3af74-eed9-479f-8adb-f923cbb5df69.png)
+
+You can also use the up and down buttons to adjust the flywheel resistance.
+
+Aside from installing the PL-2303 driver, this console application has no special requirements for installation.
+
+## The Trixter Diagnostics Application
+
+This application shows animated icons and graphs depicting the state of the bike. Unlike the console application, it lacks the numeric value for the steering.
+
+![image](https://user-images.githubusercontent.com/29954900/143249651-82dc04e5-71b5-4558-977e-b1be5be813ab.png)
+
+This application can be found in the “Trixter Additional Apps\Diagnostics” folder. The executable is TrixterDiagnostics.exe. 
+You may need to install the [Visual Studio 2005 C++ Runtime](https://www.microsoft.com/en-gb/download/details.aspx?id=26347)
+This application requires a registry key in the current user’s hive (local machine hive doesn’t work).
+Create a text file called trixter.reg with the following content:
+```
+Windows Registry Editor Version 5.00
+[HKEY_CURRENT_USER\Software\Trixter]
+[HKEY_CURRENT_USER\Software\Trixter\X Dream Biking]
+"Trixter Install Path"="C:\\Program Files\\Trixter"
+
+```
+Replace the “C:\\Program Files\\Trixter” with the actual path to the Trixter folder, being careful to use double-backslashes. 
+Save the file.
+Right click the file and select “Merge” and click yes to the dialog boxes asking you to confirm. 

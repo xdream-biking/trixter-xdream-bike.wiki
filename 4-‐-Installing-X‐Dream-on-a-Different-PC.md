@@ -1,5 +1,5 @@
 * Install the X-Dream Software
-* Connect the X-Bike
+* Connect the X-Dream Bike
 * Install the PostgreSQL software
 * (optionally) Restore the user database
 

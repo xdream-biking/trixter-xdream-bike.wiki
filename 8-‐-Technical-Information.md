@@ -1,4 +1,6 @@
-# Serial Communications - Telemetry from Bike
+# Serial Communications 
+
+## Telemetry from Bike
 
 The data comes in from the serial port at baud rate 115200 as 32-character text strings of characters 0-9 and a-f (lower case), i.e. hexadecimal text for 16 bytes. The bike this was measured on delivers packets at a rate of about 1 every 13ms (although this timing could be an artifact of the way of measuring).
 
@@ -58,7 +60,7 @@ Green = 2048
 
 ```
 
-# Serial Communications - Resistance Request to Bike
+## Resistance Request to Bike
 
 Resistance is sent to the bike in a 6-byte block of data, not rendered to text like the incoming data.
 
@@ -101,6 +103,7 @@ This application shows animated icons and graphs depicting the state of the bike
 
 This application can be found in the “Trixter Additional Apps\Diagnostics” folder. The executable is TrixterDiagnostics.exe. 
 You may need to install the [Visual Studio 2005 C++ Runtime](https://www.microsoft.com/en-gb/download/details.aspx?id=26347)
+
 This application requires a registry key in the current user’s hive (local machine hive doesn’t work).
 Create a text file called trixter.reg with the following content:
 ```

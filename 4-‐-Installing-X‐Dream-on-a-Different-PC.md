@@ -54,6 +54,9 @@ Then configure the port as follows:
 
 It may warn you that another application has already opened the port or some other error. Ignore this. Do check that other COM ports in under "Ports (COM & LPT)" are not configured to COM2 though – change them to something else or disable them if they are.
 Restart the machine and return to the device manager.
+
+## PL2303HXA PHASED OUT SINCE 2012. PLEASE CONTACT YOUR SUPPLIER
+
 A problem you might encounter here is an update of the driver, either automatically by Windows, a person doing it manually, or any driver update utility. This will likely make it stop working. It can look like this:
 
 ![image](https://github.com/drmason789/trixter-xdream-bike/assets/29954900/c8fc1fd4-2dc7-4f87-b577-8638fabe1c1d)

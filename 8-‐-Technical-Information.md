@@ -82,8 +82,8 @@ There are 250 resistance levels. Each resistance packet is as follows:
 
 There are 2 diagnostic applications supplied with the original X-Dream software:
 
-> The X-Dream Test console application
-> The Trixter Diagnostics application.
+* The X-Dream Test console application
+* The Trixter Diagnostics application
 
 ## The X-Dream Test Console Application
 

@@ -13,9 +13,9 @@ The main* files are possibly associated with various releases of X-Dream:
 
 e.g. MainXD30aN.txt is for a release of X-Dream 3.0.
 
-* Notable Configuration Settings
+# Notable Configuration Settings
 
-** Serial Port
+## Serial Port
 
 `ComPort			"COM2:"	//Sets the COM Port that the Bike is connected to, trailing colon is required.`
 

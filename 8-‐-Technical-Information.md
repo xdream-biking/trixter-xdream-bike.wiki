@@ -32,8 +32,8 @@ Many thanks to the author of [this repo](https://github.com/tommetge/trixter) fo
 * Left Brake [135, 250] (250 when released)
 * Right Brake [135, 250] (250 when released)
 * Button Flags are a bitmapped field. See XDreamControllerButtons.cs
-* Flywheel revolution time F: RPM = 600000/F approximately. #40 
-* Crank revolution time C: RPM = 1/(C * 0.000006) approximately. #19 
+* Flywheel revolution time F: RPM = 600000/F approximately. #40
+* Crank revolution time C: RPM = 1/(C * 0.000006) approximately. #19
 * Heart rate is in beats per minute.
 * Unknowns 02, 06, 07 are always 128, 255 and 255.
 * 0F is the XOR of the first 15 bytes.

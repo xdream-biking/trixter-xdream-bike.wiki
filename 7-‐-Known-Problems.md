@@ -32,7 +32,7 @@ Know when to press the green button and when such a time arises, press it.
 
 # PL2303HXA Driver Support
 
-Unfortunately, Windows 10, before very long, will restore the newer driver keeps reverting to the newer PL2303 driver which doesn’t support the PL2303HXA chip in the X-Dream V1 Bike.
+Unfortunately, Windows 10, before very long, will restore the newer PL2303 driver which doesn’t support the PL2303HXA chip in the X-Dream V1 Bike.
 
 ![image](https://user-images.githubusercontent.com/29954900/143041877-0942ece9-e443-4cf5-8c95-189656708f8b.png)
 

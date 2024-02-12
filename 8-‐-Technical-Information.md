@@ -66,7 +66,7 @@ Resistance is sent to the bike in a 6-byte block of data, not rendered to text l
 
 This must be resent at regular intervals, e.g. 10ms (this is a guess that works) otherwise the bike drops the resistance back to 0.
 
-There are 250 resistance levels. Each resistance packet is as follows:
+There are 251 resistance levels: 0 to 250. Each resistance packet is as follows:
 
 ```
                     6a 00 00 00 00 00

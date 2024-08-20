@@ -1,15 +1,18 @@
-# WMV Playback
+# WMV Playback (Blank Video)
 
 Although the simulation can be used for its purpose on a PC other than the original, there are a number of wmv (Windows Media Video) files included that the X-Dream software tries to play at various points. E.g. 
 
 * When the application starts, and is displaying the X-Dream logo, if left alone it will start playing the wmv videos from the Live\Movies\AttractVideos folder (advertising).
 * When a new tier is reached in the simulation, it plays wmv videos from the Live\Movies\TierCompletion folder (the spinning trophy cup).
+* When an account is successfully created.
 
-As far as the author knows, on hardware other than the original Dell PCs, X-dream app displays these files with blank (blue) video and working audio. These files play okay in video applications such as Windows Media Player, just not in the X-Dream application itself.
+On common modern hardware other than the original Dell PCs with their NVidia card, X-dream app displays these files with blank (blue or gray) video and working audio. These files play okay in video applications such as Windows Media Player, just not in the X-Dream application itself.
 
-There's a DirectX wrapper called [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2/releases) that will make these videos display correctly in the application.
+If the PC has an NVidia GPU, it might be sufficient to use Windows settings to add the TrixterAppRelease.exe app to the graphics settings, specifying High Performance.
 
-Download and extract the archive, and copy these files to the directory where you have TrixterAppRelease.exe:
+If this doesn't work, there's a DirectX wrapper called [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2/releases) that will make these videos display correctly in the application.
+
+Download and extract the archive, and copy these files (without their folder structure) to the directory where you have TrixterAppRelease.exe:
 
 ```
 MS\x86\D3D8.dll
@@ -21,13 +24,15 @@ dgVoodooCpl.exe
 ```
 
 dgVoodooCpl.exe will need read/write access to the file dgVoodoo.conf, so alter the .conf file's permissions or run dgVoodooCpl.exe as an administrator. Run dgVoodooCpl.exe to edit the settings.
-On the DirectX tab, ensure that the selected video card is "dgVoodoo Virtual 3D Accelerated Card" with 512MB RAM.  Others have been observed to have problems.
+On the DirectX tab, ensure that the selected video card is "dgVoodoo Virtual 3D Accelerated Card" with 512MB RAM.  Others have been observed to have problems with X-Dream.
 
 This has been observed to work on Intel HD, Intel HD 400, and Intel UHD 630 adapters.
 
+The only remaining problem known with dgVoodoo2 2.83 at the time of writing this was that the biker avatar on the user settings screen is shown with no color.
+
 ## Workaround
 
-Know when to press the green button and when such a time arises, press it.
+Know when to press the green button (K) and when such a time arises, press it.
 
 
 # PL2303HXA Driver Support

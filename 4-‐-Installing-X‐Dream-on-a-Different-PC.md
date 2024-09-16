@@ -2,6 +2,7 @@
 * Connect the X-Dream Bike
 * Install the PostgreSQL software
 * (optionally) Restore the user database
+* Check in-application video playback and potentially apply workaround
 
 # Installing the X-Dream Software
 On the new system, unzip the zip file with the Trixter software.

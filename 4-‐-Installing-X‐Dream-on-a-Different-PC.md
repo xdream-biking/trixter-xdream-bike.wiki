@@ -168,3 +168,11 @@ Windows Registry Editor Version 5.00
 Replace the "C:\\Program Files\\Trixter" with the actual path to the Trixter folder, being careful to use double-backslashes. 
 Save the file.
 Right click the file and select "Merge" and click yes to the dialog boxes asking you to confirm. Windows is typically cautious about letting users do this, because editing the registry can be dangerous. The above script is not dangerous.
+
+## Likely Problem with Modern GPUs
+
+If you're using a common CPU-integrated GPU, e.g. Intel UHD series, you may find that some videos don't display.
+
+See https://github.com/drmason789/trixter-xdream-bike/wiki/7-%E2%80%90-Known-Problems#wmv-playback-blank-video.
+
+

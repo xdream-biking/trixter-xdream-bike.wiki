@@ -169,7 +169,7 @@ Replace the "C:\\Program Files\\Trixter" with the actual path to the Trixter fol
 Save the file.
 Right click the file and select "Merge" and click yes to the dialog boxes asking you to confirm. Windows is typically cautious about letting users do this, because editing the registry can be dangerous. The above script is not dangerous.
 
-## Likely Problem with Modern GPUs
+# Likely Problem with Modern GPUs
 
 If you're using a common CPU-integrated GPU, e.g. Intel UHD series, you may find that some videos don't display.
 

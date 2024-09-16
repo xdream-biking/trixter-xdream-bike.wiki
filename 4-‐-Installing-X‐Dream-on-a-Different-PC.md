@@ -173,6 +173,6 @@ Right click the file and select "Merge" and click yes to the dialog boxes asking
 
 If you're using a common CPU-integrated GPU, e.g. Intel UHD series, you may find that some videos don't display.
 
-See https://github.com/drmason789/trixter-xdream-bike/wiki/7-%E2%80%90-Known-Problems#wmv-playback-blank-video.
+See the [workaround](https://github.com/drmason789/trixter-xdream-bike/wiki/7-%E2%80%90-Known-Problems#wmv-playback-blank-video).
 
 

@@ -6,7 +6,7 @@ Although the simulation can be used for its purpose on a PC other than the origi
 * When a new tier is reached in the simulation, it plays wmv videos from the Live\Movies\TierCompletion folder (the spinning trophy cup).
 * When an account is successfully created.
 
-On common modern hardware other than the original Dell PCs with their NVidia card, X-dream app displays these files with blank (blue or gray) video and working audio. These files play okay in video applications such as Windows Media Player, just not in the X-Dream application itself.
+On common modern hardware other than the original Dell PCs with their NVidia card (notable Intel HD, UHD, AMD Radeon), X-dream app displays these files with blank (blue or gray) video and working audio. These files play okay in video applications such as Windows Media Player, just not in the X-Dream application itself.
 
 If the PC has an NVidia or Intel Arc GPU, it might be just work or be sufficient to use Windows settings to add the TrixterAppRelease.exe app to the graphics settings, specifying High Performance.
 

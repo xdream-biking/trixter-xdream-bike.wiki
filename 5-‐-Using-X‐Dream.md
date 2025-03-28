@@ -15,7 +15,7 @@ X-Dream's user interface (UI) refers to 7 buttons that are on the X-Dream V1 bik
 |Blue (Change View)| In Game| 9 | not on the numeric keypad, hold to change view |
 |Red (Cancel)| Menus| I| e.g. hold cancel to skip |
 |Red (Cancel)| In Game| Esc| hold to exit gameplay |
-|Arrows|Everywhere| cursor keys||
+|Arrows|Everywhere| cursor/arrow keys||
 
 To exit the application:
 Esc (from the menus) and Alt-F4

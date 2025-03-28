@@ -162,5 +162,8 @@ This configuration can fail for various reasons, e.g.
 * The configured registry entries are reconfigured by another process, e.g. Group Policy
 * A user manually updating the driver
 
+# Network Error Accessing User Data
+
+Refer to the UserDataRemote configuration setting.
 
 

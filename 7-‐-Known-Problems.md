@@ -164,6 +164,6 @@ This configuration can fail for various reasons, e.g.
 
 # Network Error Accessing User Data
 
-Refer to the UserDataRemote configuration setting.
+Refer to the UserPathRemote configuration setting.
 
 

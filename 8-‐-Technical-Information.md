@@ -64,7 +64,7 @@ Green = 2048
 
 Resistance is sent to the bike in a 6-byte block of data, not rendered to text like the incoming data.
 
-This must be resent at regular intervals, e.g. 10ms (this is a guess that works) otherwise the bike drops the resistance back to 0.
+X-Dream has been measured to produce these at 60-64 per second when the required resistance level is non-zero. If the information is not sent to the bike, it drops its resistance back to 0.
 
 There are 251 resistance levels: 0 to 250. Each resistance packet is as follows:
 

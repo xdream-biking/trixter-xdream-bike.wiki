@@ -12,7 +12,7 @@ X-Dream's user interface (UI) refers to 7 buttons that are on the X-Dream V1 bik
 | Bike | Context | Keyboard | Notes |
 |--------|--------|--------|--------|
 |Green (Start)|Everywhere|K||
-|Blue (Change View)| In Game| 9 | not on the numeric keypad, hold to change view |
+|Blue (Change View)| In Game| 9 | not on the numeric keypad, hold to change view. Not available with Full Steering Assist |
 |Red (Cancel)| Menus| I| e.g. hold cancel to skip |
 |Red (Cancel)| In Game| Esc| hold to exit gameplay |
 |Arrows|Everywhere| cursor/arrow keys||

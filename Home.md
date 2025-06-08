@@ -1,5 +1,7 @@
 # Welcome to the trixter-xdream-bike wiki!
 
+## Trixter X-Dream V1
+
 This is a wiki for the Trixter X-Dream V1 exercise bike and X-Dream software.
 
 <img width="419" alt="image" src="https://github.com/user-attachments/assets/464d9bc0-2858-4f2b-804c-e630625cc68e" />

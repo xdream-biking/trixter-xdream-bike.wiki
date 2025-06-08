@@ -2,7 +2,7 @@ Welcome to the trixter-xdream-bike wiki!
 
 This is a wiki for the Trixter X-Dream V1 exercise bike and X-Dream software.
 
-<img width="419" alt="image" src="https://github.com/user-attachments/assets/36f258b9-096b-4495-89de-176ae1d7e6f9" />
+<img width="419" alt="image" src="https://github.com/user-attachments/assets/464d9bc0-2858-4f2b-804c-e630625cc68e" />
 
 It is not intended for the X-Dream V2 or Trixter VR products, but this is not known for sure as the maintainer does not have access to one.
 

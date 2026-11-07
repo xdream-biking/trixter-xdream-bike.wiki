@@ -32,7 +32,7 @@ UserNetworkBackupPath	"\\trixter02\Users\Public\Documents\backup"		//Place where
 UserPathRemote		1			//Sets game to use Networked paths (taken from above)
 ```
 
-If UserPathRemote is 1, the account that X-Dream runs under has write access to the folder specified by UserNetworkPath.
+If UserPathRemote is 1, the account that X-Dream runs under requires write access to the folder specified by UserNetworkPath.
 If UserPathRemote is 0, the account that X-Dream runs under requires write access to the localuser folder in the folder X-Dream runs from (Live on Trixter PCs - the folder with TrixterAppRelease.exe)
 
 If this is configured incorrectly you will get a "Network Error" attempting to save user data.

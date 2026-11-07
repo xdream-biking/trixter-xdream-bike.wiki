@@ -164,6 +164,6 @@ This configuration can fail for various reasons, e.g.
 
 # Network Error Accessing User Data
 
-Refer to the UserPathRemote configuration setting.
+Refer to the [UserPathRemote](https://github.com/xdream-biking/trixter-xdream-bike/wiki/6-%E2%80%90-X%E2%80%90Dream-Configuration-File#location-of-user-data-pre-350) configuration setting.
 
 

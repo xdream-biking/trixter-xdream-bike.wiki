@@ -2,6 +2,9 @@
 
 As the handlebars are tilted side to side, the internal mechanism turns a potentiometer, adjusting the resistance read by the PCB components. This is fed back to the computer in the form of a number 0..255 (left..right). It should be about 115-120 when centered.
 
+For those looking to replace the potentiometer, at least 1 has been observed to have the following markings: RV24YN20S B103 165C
+It is a 10 kilo-ohm with a linear scale.
+
 Apparently there are 2 different PCBs and they calibrate in slightly different ways. Let's refer to these as X and Y.
 
 **Definition: _Common calibration procedure_**

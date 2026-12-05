@@ -84,7 +84,7 @@ X-Dream also sends fan data through COM3 by default.
 
 ```
                           6a 00 00
-(00) Header ---------------+  |  |
+(00) Header (0x6a) ----------+  |  |
 (01) Voltage -----------------+  |
 (02) XOR of 00..01---------------+
 ```

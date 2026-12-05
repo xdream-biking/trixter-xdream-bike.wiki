@@ -69,13 +69,13 @@ X-Dream has been measured to produce these at 60-64 per second when the required
 There are 251 resistance levels: 0 to 250. Each resistance packet is as follows:
 
 ```
-                    6a 00 00 00 00 00
-00 Header (0x6a) ----+  |  |  |  |  |
-01 Level (0..0xFA)------+  |  |  |  |
-02 (Level+0x3C)%0xFF ------+  |  |  |
-03 (Level+0x5A)%0xFF ---------+  |  |
-04 (Level+0x78)%0xFF ------------+  |
-05 XOR of 00..04 -------------------+
+                      6a 00 00 00 00 00
+(00) Header (0x6a) ----+  |  |  |  |  |
+(01) Level (0..0xFA)------+  |  |  |  |
+(02) (Level+0x3C)%0xFF ------+  |  |  |
+(03) (Level+0x5A)%0xFF ---------+  |  |
+(04) (Level+0x78)%0xFF ------------+  |
+(05) XOR of 00..04 -------------------+
 ```
 
 ## Fan
@@ -83,10 +83,10 @@ There are 251 resistance levels: 0 to 250. Each resistance packet is as follows:
 X-Dream also sends fan data through COM3 by default.
 
 ```
-                        6a 00 00
-00 Header ---------------+  |  |
-01 Voltage -----------------+  |
-02 XOR of 00..01---------------+
+                          6a 00 00
+(00) Header ---------------+  |  |
+(01) Voltage -----------------+  |
+(02) XOR of 00..01---------------+
 ```
 
 There are configuration settings indicating:

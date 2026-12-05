@@ -78,6 +78,23 @@ There are 251 resistance levels: 0 to 250. Each resistance packet is as follows:
 05 XOR of 00..04 -------------------+
 ```
 
+## Fan
+
+X-Dream also sends fan data through COM3 by default.
+
+```
+                        6a 00 00
+00 Header ---------------+  |  |
+01 Voltage -----------------+  |
+02 XOR of 00..01---------------+
+```
+
+There are configuration settings indicating:
+- FanPort: (default "COM3:") the COM port the fan is on
+- FanStartupThreshold: (default 50) the minimum voltage required for the fan to start spinning
+
+When the configuration setting for the minimum voltage was set to 50, it was found that the "Voltage" field in the above packet was 50. This went up when the bike speed was faster, and dropped to 50 when the bike was stopped.
+
 # Diagnostic Utilities
 
 There are 2 diagnostic applications supplied with the original X-Dream software:
